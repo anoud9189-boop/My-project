@@ -1,0 +1,4 @@
+package:F2CTempConverter
+Type:Package
+Title:TemperatureConversionPackageforDemonstration
+Version:0.0.1.
